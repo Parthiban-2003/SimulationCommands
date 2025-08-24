@@ -1,0 +1,14 @@
+C:\inetpub\wwwroot\FileSystemSimulation\FileSystemSimulation\bin\Debug\net7.0\FileSystemSimulation.exe
+C:\inetpub\wwwroot\FileSystemSimulation\FileSystemSimulation\bin\Debug\net7.0\FileSystemSimulation.deps.json
+C:\inetpub\wwwroot\FileSystemSimulation\FileSystemSimulation\bin\Debug\net7.0\FileSystemSimulation.runtimeconfig.json
+C:\inetpub\wwwroot\FileSystemSimulation\FileSystemSimulation\bin\Debug\net7.0\FileSystemSimulation.dll
+C:\inetpub\wwwroot\FileSystemSimulation\FileSystemSimulation\bin\Debug\net7.0\FileSystemSimulation.pdb
+C:\inetpub\wwwroot\FileSystemSimulation\FileSystemSimulation\obj\Debug\net7.0\FileSystemSimulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\inetpub\wwwroot\FileSystemSimulation\FileSystemSimulation\obj\Debug\net7.0\FileSystemSimulation.AssemblyInfoInputs.cache
+C:\inetpub\wwwroot\FileSystemSimulation\FileSystemSimulation\obj\Debug\net7.0\FileSystemSimulation.AssemblyInfo.cs
+C:\inetpub\wwwroot\FileSystemSimulation\FileSystemSimulation\obj\Debug\net7.0\FileSystemSimulation.csproj.CoreCompileInputs.cache
+C:\inetpub\wwwroot\FileSystemSimulation\FileSystemSimulation\obj\Debug\net7.0\FileSystemSimulation.dll
+C:\inetpub\wwwroot\FileSystemSimulation\FileSystemSimulation\obj\Debug\net7.0\refint\FileSystemSimulation.dll
+C:\inetpub\wwwroot\FileSystemSimulation\FileSystemSimulation\obj\Debug\net7.0\FileSystemSimulation.pdb
+C:\inetpub\wwwroot\FileSystemSimulation\FileSystemSimulation\obj\Debug\net7.0\FileSystemSimulation.genruntimeconfig.cache
+C:\inetpub\wwwroot\FileSystemSimulation\FileSystemSimulation\obj\Debug\net7.0\ref\FileSystemSimulation.dll
